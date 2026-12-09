@@ -1,0 +1,21 @@
+USE trip_management;
+describe user;
+describe country;
+describe state;
+describe city;
+describe booking;
+describe stay;
+describe food;
+describe tourist_place;
+describe payment;
+
+USE trip_management;
+select*from user;
+select*from country;
+select*from state;
+select*from city;
+select*from booking;
+select*from stay;
+select*from food;
+select*from tourist_place;
+select*from payment;
